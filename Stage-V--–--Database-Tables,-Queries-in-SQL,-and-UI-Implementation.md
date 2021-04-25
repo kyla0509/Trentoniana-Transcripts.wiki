@@ -34,14 +34,14 @@ Once your permissions and paths are set, create your database by typing the foll
 This is a script that completes the tasks of creating tables, as well as populating them with data. The script leaves you within the psql database and from there, you are able to begin using psql queries to do whatever you may need to do with the data!  
 
 To run and access the web interface,
-# install pip for Python 3
+install pip for Python 3
 `sudo apt update`
 `sudo apt install python3-pip`
-# install psycopg2
+install psycopg2
 `pip3 install psycopg2-binary`
-# install flask
+install flask
 `pip3 install flask`
-# logout, then login again to inherit new shell environment
+logout, then login again to inherit new shell environment
 
 run the following command:
 `chmod +x run-web.sh`
