@@ -18,6 +18,8 @@
 **queries.sql** : this file holds all of the queries our group created and the entire file can be run at once using `\i queries.sql` in the psql database, or, you can run the queries one at a time. These queries demonstrate the different sql commands our database is capable of doing.  
   
 **run.sh** : this file is the file you run to create, set up and populate the database. You may need to run `chmod +x run.sh` to be able to run this run. Run this file in the regular terminal, not psql. Some of the path variables within run.sh may need to be changed depending on which file you are in when you run it. Please keep this in mind before using.
+
+**run-web.sh** : this file runs the web server using flask. Like run.sh, you may need to run `chmod +x run-web.sh` to be able to run this file. After it's executed, you can access the web site using http://127.0.0.1:5000/ in Firefox or any web browser. Use ctrl + c in the terminal to stop the web server from running.
   
 # INSTALLATION INSTRUCTIONS  
 Download the contents of our repo. Within the file CAB DOCS is the file Database Documents where you will find the needed files.
@@ -30,7 +32,22 @@ Once your permissions and paths are set, create your database by typing the foll
 `chmod +x run.sh`  
 `./run.sh`  
 This is a script that completes the tasks of creating tables, as well as populating them with data. The script leaves you within the psql database and from there, you are able to begin using psql queries to do whatever you may need to do with the data!  
-  
+
+To run and access the web interface,
+# install pip for Python 3
+`sudo apt update`
+`sudo apt install python3-pip`
+# install psycopg2
+`pip3 install psycopg2-binary`
+# install flask
+`pip3 install flask`
+# logout, then login again to inherit new shell environment
+
+run the following command:
+`chmod +x run-web.sh`
+`./run-web.sh`
+then browse to http://127.0.0.1:5000/
+
 To drop the database. Run the command  
 `\i drop.sql`  
 in your psql database to drop all the views and tables. Enter  
@@ -38,3 +55,4 @@ in your psql database to drop all the views and tables. Enter
 to exit your database and enter  
 `dropdb TrentonianaDB`  
 to drop the entire database.
+
