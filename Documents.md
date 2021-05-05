@@ -1,4 +1,4 @@
-Click [here](https://github.com/TCNJ-degoodj/stage-2b-group-3/tree/main/CAB%20Docs) to access all our documents!
+Click [here](https://github.com/kyla0509/Trentoniana-Transcripts/tree/main/CAB%20Docs) to access all our documents!
 
 [Stage IIa - Project Proposal and Specifications First Draft](https://github.com/TCNJ-degoodj/stage-2b-group-3/blob/main/CAB%20Docs/Stage%202A%20-%20CAB%20Project%20Proposal%20-%20Group%203.pdf.pdf)  
 [Stage IIb - Project Proposal and Specifications Final Draft](https://github.com/TCNJ-degoodj/stage-2b-group-3/blob/main/CAB%20Docs/Stage%202B%20-%20CAB%20Project%20Proposal%20-%20Group%203.pdf)  
